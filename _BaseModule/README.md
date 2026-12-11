@@ -1,4 +1,4 @@
-# Polish Signs WE-Module for Cities: Skylines II  
+# Polish Signs WE-Module
 
 Cześć and Hello!  
 This is a **Write Everywhere module** that brings a collection of **Polish signs** into your game.  
